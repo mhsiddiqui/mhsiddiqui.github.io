@@ -2,15 +2,23 @@
   "personal_info": {
     "name": "Muhammad Hassan Siddiqui",
     "short_name": "M. Hassan",
-    "title": "Full-Stack Developer",
-    "tagline": "I build fast, reliable products end-to-end — from database to UI.",
+    "title": "AI Engineer — Agentic Systems",
+    "tagline": "I build LLM-powered features and run multi-agent engineering workflows — on a backend that holds up in production.",
     "location": "Lahore, Pakistan"
   },
   "about_me": {
     "from_date": "2014-02",
-    "text": "{years}+ years building products end-to-end — backend systems that hold up in production, and the frontends on top of them. My core strength is high-stakes data work — migrating millions of records with zero data loss, and scaling products from alpha to 100k+ users on Python, Django, and AWS — but I'm just as comfortable picking up React and Next.js to ship a feature's UI when that's what the work needs. I've shipped across ed-tech, sports analytics, and loyalty platforms; these days I lead teams, own architecture decisions, and build LLM-powered features. Mostly I sweat the unglamorous things that keep systems alive: clean data models, fast pipelines, and deploys that don't wake you at 2am."
+    "text": "AI engineer with {years}+ years of software engineering behind me. Today I build LLM-powered product features — AI-generated report summaries at Search Atlas, GPT-4 email understanding at Supercal — and I develop with several coding agents in parallel, orchestrated through Paseo, T3 Code, and Omp, with agentic testing to verify that what the agents built actually works. What makes it hold up in production is the engineering underneath: I've migrated millions of records with zero data loss, scaled products from alpha to 100k+ users on Python, Django, and AWS, and I lead teams and own architecture decisions. I care about the unglamorous parts of AI systems too — prompt management, evaluation by observed behavior, clean data models, fast pipelines, and deploys that don't wake you at 2am."
   },
   "skills": [
+    { "name": "Multi-Agent Orchestration", "icon": "mdi:robot-outline" },
+    { "name": "Agentic Testing", "icon": "mdi:test-tube" },
+    { "name": "Paseo", "icon": "mdi:console-network-outline" },
+    { "name": "T3 Code", "icon": "mdi:code-braces-box" },
+    { "name": "Omp", "icon": "mdi:console" },
+    { "name": "OpenAI SDK", "icon": "openai" },
+    { "name": "LLM Integration", "icon": "mdi:brain" },
+    { "name": "Prompt Engineering", "icon": "mdi:text-box-edit-outline" },
     { "name": "Python", "icon": "python" },
     { "name": "JavaScript", "icon": "javascript" },
     { "name": "TypeScript", "icon": "typescript" },
@@ -33,7 +41,6 @@
     { "name": "Nginx", "icon": "nginx" },
     { "name": "Jenkins", "icon": "jenkins" },
     { "name": "GitHub Actions", "icon": "githubactions" },
-    { "name": "OpenAI SDK", "icon": "openai" },
     { "name": "Apache Airflow", "icon": "apacheairflow" },
     { "name": "Pandas", "icon": "pandas" },
     { "name": "Scrapy", "icon": "scrapy" },
@@ -49,11 +56,12 @@
       "end": null,
       "location": "Lahore, Pakistan (Remote)",
       "highlights": [
-        "Own the SEO Report Builder module, composing reports from integrated data modules (Google Search Console, Business Profile, Ads, Analytics, Meta Ads, LLM Performance, Keyword Report, AI SEO) with AI-generated summaries, flexible layouts, email scheduling, and report/presentation export.",
-        "Redesigned the Report Builder module for flexibility and robustness, using caching to cut page-load time for larger reports from 10–15s to ~5s.",
-        "Optimized presentation generation from ~3 minutes to under 1 minute.",
-        "Built AI-generated summaries for individual data modules and for the full report and portfolio.",
-        "Built several ReactJS components powering the Report Builder module's frontend.",
+        "Develop with multiple AI coding agents in parallel, orchestrated through Paseo, T3 Code, and Omp, splitting work into independent tasks that agents implement side by side.",
+        "Validate agent-written changes with agentic testing — agents exercise the running feature end to end — so correctness is confirmed by observed behavior rather than assumed from the diff.",
+        "Built AI-generated summaries for individual data modules and for the full report and portfolio in the SEO Report Builder.",
+        "Own the SEO Report Builder module, composing reports from integrated data modules (Google Search Console, Business Profile, Ads, Analytics, Meta Ads, LLM Performance, Keyword Report, AI SEO) with flexible layouts, email scheduling, and report/presentation export.",
+        "Redesigned the module for flexibility and robustness, using caching to cut page-load time for larger reports from 10–15s to ~5s, and cut presentation generation from ~3 minutes to under 1 minute.",
+        "Built several ReactJS components powering the Report Builder frontend.",
         "Lead a 2-person team on the module."
       ]
     },
@@ -65,6 +73,7 @@
       "location": "Lahore, Pakistan",
       "highlights": [
         "Lead architecture across client products including Toastmasters International's data-migration platform (6–7M member, club, and program records) and Supercal's AI email scheduling.",
+        "Improved the GPT-4 email-parsing layer in Supercal's AI scheduler, cutting its error rate from ~30% to ~10%, and moved prompt management to Jinja2 templates.",
         "Design and ship backend features end-to-end — schema, APIs, task queues, and deployment — including a rule-based validation engine that gates data quality across millions of records before migration cutover.",
         "Mentor a rotating group of ~10 engineers; several have moved from first production-scale codebase to independent feature ownership.",
         "Coordinate technical planning and release delivery across 10–15 engineers per cycle; led the 4-month Toastmasters migration program from design through cutover, cutting full-migration runtime from 30+ hours to 4–5 hours."
@@ -120,13 +129,34 @@
   ],
   "projects": [
     {
+      "name": "Multi-Agent Development Workflow",
+      "description": "My day-to-day engineering workflow at Search Atlas: several AI coding agents work in parallel on scoped tasks, and agentic testing verifies the results before they ship.",
+      "tech": ["Paseo", "T3 Code", "Omp", "Agentic Testing", "Python", "Django", "ReactJS"],
+      "contributions": [
+        "Run multiple coding agents concurrently through Paseo, T3 Code, and Omp, giving each a self-contained task so work proceeds in parallel.",
+        "Use agentic testing to drive the running feature end to end and confirm that agent-written code behaves correctly before it is merged.",
+        "Review and integrate agent output myself, keeping architecture decisions and final correctness with the engineer."
+      ],
+      "links": { "live": null, "repo": null }
+    },
+    {
+      "name": "Supercal",
+      "description": "Email-based meeting scheduler (beta) that uses GPT-4 to read participant replies and converge a group on a meeting time without manual back-and-forth. Built on Django + AWS, integrating Google Calendar and Outlook Calendar APIs.",
+      "tech": ["Python", "Django", "OpenAI GPT-4", "Google Calendar API", "Outlook Calendar API", "AWS"],
+      "contributions": [
+        "Improved the GPT-4 email-parsing layer on a pre-existing codebase, cutting its error rate from ~30% to ~10%.",
+        "Redesigned prompt management from raw Python strings to Jinja2 templates, making prompts far easier to design, maintain, and iterate on."
+      ],
+      "links": { "live": null, "repo": null }
+    },
+    {
       "name": "Search Atlas — Report Builder",
       "description": "SEO platform offering a suite of tools. I own the Report Builder module, which composes reports from integrated data modules (Google Search Console, Business Profile, Ads, Analytics, Meta Ads, LLM Performance, Keyword Report, AI SEO) with AI-generated summaries, flexible layouts, email scheduling, and report/presentation export.",
-      "tech": ["Python", "Django", "Django REST Framework", "FastAPI", "Celery", "Redis", "PostgreSQL", "ReactJS"],
+      "tech": ["Python", "Django", "Django REST Framework", "FastAPI", "Celery", "Redis", "PostgreSQL", "ReactJS", "LLM Integration"],
       "contributions": [
+        "Built AI-generated summaries for individual data modules and for the full report and portfolio.",
         "Redesigned the entire Report Builder module for flexibility and robustness, using caching to cut page-load time for larger reports from 10–15s to ~5s.",
         "Optimized presentation generation from ~3 minutes to under 1 minute.",
-        "Built AI-generated summaries for individual data modules and for the full report and portfolio.",
         "Built several ReactJS components powering the module's frontend.",
         "Lead a 2-person team on the module."
       ],
@@ -180,16 +210,6 @@
         "Built the coach panel that lets coaches track, compare, and evaluate athletes.",
         "Grew the product from alpha to 100k+ users, driving architecture decisions and re-architecting deployment to Docker + AWS (Elastic Beanstalk, ECS, S3, RDS) with Jenkins CI as traffic scaled.",
         "Recovered a full database loss from backup with zero data lost and hardened the server against future breaches."
-      ],
-      "links": { "live": null, "repo": null }
-    },
-    {
-      "name": "Supercal",
-      "description": "Email-based meeting scheduler (beta) that uses GPT-4 to read participant replies and converge a group on a meeting time without manual back-and-forth. Built on Django + AWS, integrating Google Calendar and Outlook Calendar APIs.",
-      "tech": ["Python", "Django", "OpenAI GPT-4", "Google Calendar API", "Outlook Calendar API", "AWS"],
-      "contributions": [
-        "Improved the GPT-4 email-parsing layer on a pre-existing codebase, cutting its error rate from ~30% to ~10%.",
-        "Redesigned prompt management from raw Python strings to Jinja2 templates, making prompts far easier to design, maintain, and iterate on."
       ],
       "links": { "live": null, "repo": null }
     },

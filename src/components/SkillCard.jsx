@@ -24,7 +24,7 @@ export default function SkillCard({ skill, index = 0 }) {
         />
         <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50 ring-1 ring-emerald-100 transition-all duration-300 group-hover:from-emerald-500 group-hover:to-teal-500 group-hover:ring-emerald-400 group-hover:ring-offset-2 group-hover:ring-offset-white">
           <Icon
-            icon={`simple-icons:${skill.icon}`}
+            icon={skill.icon.includes(':') ? skill.icon : `simple-icons:${skill.icon}`}
             className="h-7 w-7 text-emerald-700 transition-colors duration-300 group-hover:text-white"
           />
         </div>
